@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1InzkH8vB_tVh1fxYRNDCblqwev2s2sxk
 
 # TCC I — Random Forest: ajuste experimental (ULB e IEEE-CIS)
-Baseado em `tcc1.ipynb`. Objetivo: comparar a configuração original com configurações alternativas por PR-AUC (integração trapezoidal), sem consultar o teste reservado. Execute primeiro ULB; depois, se desejar, altere `BASE` para IEEE e execute novamente. Não há benchmark computacional nesta versão.
+Baseado em `tcc1.ipynb`. Objetivo: comparar a configuração original com configurações alternativas por PR-AUC , sem consultar o teste reservado. Execute primeiro ULB; depois, se desejar, altere `BASE` para IEEE e execute novamente. Não há benchmark computacional nesta versão.
 
 ULB: teste agrupado por atributos idênticos e quatro folds estratificados agrupados no desenvolvimento (aproximadamente 60/20/20). IEEE: teste cronológico e validação de janela expansiva, sem embaralhar o tempo. Os resultados não são diretamente comparáveis entre bases. A busca é exploratória; o melhor resultado de CV pode ser otimista por seleção.
 """
