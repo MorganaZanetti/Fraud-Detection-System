@@ -8,7 +8,7 @@ O trabalho tem como objetivo avaliar comparativamente modelos supervisionados de
 
 A partir dos resultados experimentais, pretende-se selecionar um pipeline para cada conjunto de dados e integrá-lo a uma aplicação web desenvolvida em Django, destinada ao apoio à revisão humana de transações potencialmente fraudulentas.
 
-Nesta primeira etapa (TCC I), o projeto concentra-se na fundamentação teórica, definição da metodologia, caracterização dos conjuntos de dados e realização de experimentos iniciais com Random Forest.
+Nesta primeira etapa (TCC I), o projeto concentra-se na fundamentação teórica, definição da metodologia, caracterização dos dois conjuntos de dados e realização de experimentos iniciais com Random Forest exclusivamente no conjunto ULB.
 
 ## Estrutura do repositório
 
@@ -20,7 +20,7 @@ Nesta primeira etapa (TCC I), o projeto concentra-se na fundamentação teórica
 
 ## Evolução dos experimentos
 
-Os experimentos foram organizados em três etapas:
+Até o momento, os experimentos de treinamento e avaliação dos modelos foram realizados exclusivamente no conjunto de dados ULB, sendo organizados em três etapas:
 
 | Notebook | Descrição |
 |---|---|
@@ -29,8 +29,6 @@ Os experimentos foram organizados em três etapas:
 | `RF_corrigido.ipynb` | Experimentos realizados com o protocolo experimental corrigido. |
 
 Os experimentos preliminares foram preservados para documentar a evolução metodológica do trabalho.
-
-Os resultados experimentais de desempenho apresentados na versão final do artigo do TCC I correspondem aos experimentos corrigidos, realizados após o feedback da orientadora.
 
 ## Conjuntos de dados
 
@@ -92,4 +90,6 @@ Os arquivos presentes na pasta `Reprodutibilidade/` permitem consultar os result
 
 TCC I — 2º semestre de 2026.
 
-O desenvolvimento da aplicação Django, a comparação completa dos modelos supervisionados e a validação da integração estão previstos para o TCC II.
+Nesta etapa, foram realizadas a caracterização dos conjuntos de dados ULB e IEEE-CIS e a avaliação experimental inicial do Random Forest no ULB.
+
+Para o TCC II, estão previstas a realização dos experimentos no IEEE-CIS, a comparação completa dos modelos supervisionados, a seleção dos pipelines conforme os critérios definidos na metodologia e sua integração e validação em uma aplicação web desenvolvida em Django.
